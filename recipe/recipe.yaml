@@ -1,6 +1,6 @@
 context:
   name: sqruff
-  version: "0.44.0"
+  version: "0.46.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/quarylabs/sqruff/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 24345a86b4b5ec5f312f8951071f75d1b0b918077bfe23fa21642034abd8641d
+  sha256: 8a9d2f025c43eed3fa8d0c2181e3c796c76d88968caf9eb42d09acdff3b41e6c
 
 build:
   number: 0
